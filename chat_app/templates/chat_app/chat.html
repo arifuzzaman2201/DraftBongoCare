@@ -1,0 +1,21 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>BongoCare</title>
+    <link rel="stylesheet" href="{% static 'chat_app/style.css' %}">
+</head>
+<body>
+<div class="chat-wrapper">
+    <div class="chat-header">🤖 BongoCare</div>
+    <div id="chat-box" class="chat-box">
+        <div class="message bot">Hello 👋 I'm here to support you.</div>
+    </div>
+    <div class="chat-input">
+        <input id="user-input" placeholder="Type your message..." />
+        <button onclick="sendMessage()">➤</button>
+    </div>
+</div>
+<script src="{% static 'chat_app/chat.js' %}"></script>
+</body>
+</html>
